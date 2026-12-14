@@ -52,7 +52,7 @@
     "boyut": "389 KB",
     "surum": "2.1",
     "etiketler": ["klasik mekanik", "hareket denklemleri"],
-    "denklem": "\\begin{aligned} \\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial \\dot{q}_i}\\right) - \\frac{\\partial L}{\\partial q_i} &= 0 & L &= T(\\dot{q}) - U(|\\vec{r}|) \\\\ \\frac{\\partial L}{\partial \\dot{q}} &= \\vec{p} & \\frac{\\partial L}{\\partial q} &= -\\frac{\\partial U}{\\partial q} = -\\vec{\\nabla}U(|\\vec{r}|) \\end{aligned}",
+    "denklem": "\\begin{aligned} \\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial \\dot{q}_i}\\right) - \\frac{\\partial L}{\\partial q_i} &= 0 & L &= T(\\dot{q}) - U(|\\vec{r}|) \\\\ \\frac{\\partial L}{\\partial \\dot{q}} &= \\vec{p} & \\frac{\\partial L}{\\partial q} &= -\\frac{\\partial U}{\\partial q} = -\\vec{\\nabla}U(|\\vec{r}|) \\end{aligned}",
     "link": "assets/klasik-mekanik-ders-notlari.pdf"
   },
   {
