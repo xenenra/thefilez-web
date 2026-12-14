@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cift-sarkac",
+    "baslik": "Çift sarkaç ve kaos simülasyonu",
+    "kategori": "simulasyon",
+    "ozet": "Başlangıç koşullarındaki küçücük farkların yörüngeyi nasıl değiştirdiğini izle.",
+    "aciklama": "İki çift sarkacı çok küçük açı farkıyla aynı anda çalıştıran Python simülasyonu. Hareket denklemleri Lagrange yöntemiyle çıkarılır ve dördüncü mertebe Runge-Kutta ile çözülür.",
+    "tarih": "2026-11-28",
+    "tur": "ZIP",
+    "boyut": "14 MB",
+    "surum": "1.2.0",
+    "etiketler": ["mekanik", "kaos", "python"],
+    "denklem": "\\frac{d}{dt}\\frac{\\partial L}{\\partial \\dot{\\theta}_i} - \\frac{\\partial L}{\\partial \\theta_i} = 0, \\quad i = 1,2",
+    "link": "https://github.com/KULLANICI_ADI/DEPO_ADI/releases/download/v1.2.0/cift-sarkac.zip"
+  },
+  {
+    "id": "yorunge",
+    "baslik": "Kepler yörünge laboratuvarı",
+    "kategori": "simulasyon",
+    "ozet": "İlk hızı değiştirerek çember, elips ve hiperbol yörüngeleri oluştur.",
+    "aciklama": "Merkezi kütleçekim alanında bir cismin hareketini hesaplayan, tarayıcıda çalışan simülasyon. Enerji ve açısal momentum korunumu ekranda izlenebilir.",
+    "tarih": "2026-10-15",
+    "tur": "ZIP",
+    "boyut": "2.1 MB",
+    "surum": "0.9.0",
+    "etiketler": ["kütleçekim", "yörünge", "javascript"],
+    "denklem": "\\ddot{\\vec{r}} = -\\frac{GM}{r^3}\\,\\vec{r}",
+    "link": "assets/yorunge-lab.zip"
+  },
+  {
+    "id": "sonumlu-sarkac",
+    "baslik": "Sönümlü sarkaçta sönüm katsayısı ölçümü",
+    "kategori": "arastirma",
+    "ozet": "Video analiziyle genlik azalmasından sönüm katsayısının bulunması.",
+    "aciklama": "Sarkaç hareketi videoya alınır, konum verisi kare kare çıkarılır ve üstel zarf eğrisi uydurularak sönüm katsayısı hesaplanır. Rapor, yöntem ve hata analizini içerir.",
+    "tarih": "2026-09-02",
+    "tur": "PDF",
+    "boyut": "2.4 MB",
+    "surum": "1.0",
+    "etiketler": ["deney", "veri analizi", "mekanik"],
+    "denklem": "\\theta(t) = \\theta_0 e^{-\\gamma t}\\cos(\\omega_d t + \\varphi), \\quad \\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}",
+    "link": "assets/sonumlu-sarkac.pdf"
+  },
+  {
+    "id": "maxwell",
+    "baslik": "Elektromanyetizma: Maxwell denklemleri",
+    "kategori": "ders-notu",
+    "ozet": "Dört denklemin diferansiyel ve integral biçimleri, çözümlü örneklerle.",
+    "aciklama": "Gauss yasasından yer değiştirme akımına kadar temel kavramlar ve boşlukta elektromanyetik dalga denkleminin türetilişi.",
+    "tarih": "2026-06-20",
+    "tur": "PDF",
+    "boyut": "3.8 MB",
+    "surum": "2.1",
+    "etiketler": ["elektromanyetizma", "vektör analizi"],
+    "denklem": "\\begin{aligned} \\nabla\\cdot\\vec{E} &= \\rho/\\varepsilon_0 & \\nabla\\cdot\\vec{B} &= 0 \\\\ \\nabla\\times\\vec{E} &= -\\partial_t\\vec{B} & \\nabla\\times\\vec{B} &= \\mu_0\\vec{J} + \\mu_0\\varepsilon_0\\,\\partial_t\\vec{E} \\end{aligned}",
+    "link": "assets/maxwell-notlari.pdf"
+  },
+  {
+    "id": "sabitler",
+    "baslik": "Fizik sabitleri ve formül kâğıdı",
+    "kategori": "kaynak",
+    "ozet": "Sık kullanılan sabitler, birimler ve temel formüller tek dosyada.",
+    "aciklama": "Ders çalışırken ve problem çözerken hızlı başvuru için derlenmiş sabitler, birim dönüşümleri ve formüller.",
+    "tarih": "2026-03-11",
+    "tur": "PDF",
+    "boyut": "640 KB",
+    "surum": "1.3",
+    "etiketler": ["sabitler", "formül", "başvuru"],
+    "denklem": "\\alpha = \\frac{e^2}{4\\pi\\varepsilon_0\\hbar c} \\approx \\frac{1}{137}",
+    "link": "assets/formul-kagidi.pdf"
+  }
+]

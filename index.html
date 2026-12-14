@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Filez | Fizik arşivi</title>
+  <meta name="description" content="Fizik simülasyonları, araştırmalar, ders notları ve derlenmiş kaynaklar.">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tema')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#top">THE FILEZ</a>
+    <nav>
+      <a href="#arsiv">Arşiv</a>
+      <a href="#hakkinda">Hakkında</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <button id="temaBtn" class="btn" type="button">Açık tema</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <h1>Denklemlerden çalışan dosyalara</h1>
+        <p>Fizik simülasyonlarım, araştırmalarım, ders notlarım ve derlediğim kaynaklar tek bir arşivde. İncele, indir, kendin dene.</p>
+        <dl id="istatistik" class="stats"></dl>
+      </div>
+      <figure>
+        <canvas id="osiloskop" width="360" height="360" aria-label="Hareketli Lissajous eğrisi"></canvas>
+        <figcaption>Lissajous eğrisi: x = sin(3t + φ), y = sin(2t)</figcaption>
+      </figure>
+    </section>
+
+    <section id="arsiv">
+      <h2>Arşiv</h2>
+      <div class="toolbar">
+        <input id="arama" type="search" placeholder="Başlık, açıklama veya etiket ara" aria-label="Arşivde ara">
+        <div id="filtreler" class="filters"></div>
+      </div>
+      <p id="durum" class="status" aria-live="polite">Arşiv yükleniyor…</p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="hakkinda">
+      <h2>Hakkında</h2>
+      <p>Ben Batuhan Uygun, Fizik Bölümü öğrencisiyim. Derslerde ve kendi merakımla ürettiğim çalışmaları burada biriktiriyorum. Bir hata bulursan ya da bir fikrin varsa bana yaz.</p>
+    </section>
+  </main>
+
+  <footer id="iletisim">
+    <h2>İletişim</h2>
+    <div class="links">
+      <a href="mailto:iletisim@thefilez.com">E-posta</a>
+      <a href="https://github.com/KULLANICI_ADI" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/KULLANICI_ADI" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <small>© <span id="yil"></span> The Filez</small>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modalBaslik">
+    <div id="modalIcerik" class="modal-body"></div>
+  </dialog>
+</body>
+</html>
