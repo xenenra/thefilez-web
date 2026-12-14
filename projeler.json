@@ -52,7 +52,7 @@
     "boyut": "389 KB",
     "surum": "2.1",
     "etiketler": ["klasik mekanik", "hareket denklemleri"],
-    "denklem": "\\begin{aligned} \\nabla\\cdot\\vec{E} &= \\rho/\\varepsilon_0 & \\nabla\\cdot\\vec{B} &= 0 \\\\ \\nabla\\times\\vec{E} &= -\\partial_t\\vec{B} & \\nabla\\times\\vec{B} &= \\mu_0\\vec{J} + \\mu_0\\varepsilon_0\\,\\partial_t\\vec{E} \\end{aligned}",
+    "denklem": "\\begin{aligned} \\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial \\dot{q}\_i}\\right) - \\frac{\\partial L}{\\partial q\_i} &amp;= 0 &amp; L &amp;= T(\\dot{q}) - U(|\\vec{r}|) \\\\ \\frac{\\partial L}{\\partial \\dot{q}} &amp;= \\vec{p} &amp; \\frac{\\partial L}{\\partial q} &amp;= -\\frac{\\partial U}{\\partial q} = -\\vec{\\nabla}U(|\\vec{r}|) \\end{aligned}",
     "link": "assets/klasik-mekanik-ders-notlari.pdf"
   },
   {
