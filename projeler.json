@@ -42,18 +42,18 @@
     "link": "assets/sonumlu-sarkac.pdf"
   },
   {
-    "id": "maxwell",
-    "baslik": "Elektromanyetizma: Maxwell denklemleri",
+    "id": "klasik-mekanik-ders-notlari",
+    "baslik": "Klasik Mekanik Ders Notları",
     "kategori": "ders-notu",
-    "ozet": "Dört denklemin diferansiyel ve integral biçimleri, çözümlü örneklerle.",
-    "aciklama": "Gauss yasasından yer değiştirme akımına kadar temel kavramlar ve boşlukta elektromanyetik dalga denkleminin türetilişi.",
-    "tarih": "2026-06-20",
+    "ozet": "Ders notlarım.",
+    "aciklama": "Lagrange Fonksiyonui Euler-Lagrange Hareket denklem soruları için anlatım içerir.",
+    "tarih": "2026-12-15",
     "tur": "PDF",
-    "boyut": "3.8 MB",
+    "boyut": "389 KB",
     "surum": "2.1",
-    "etiketler": ["elektromanyetizma", "vektör analizi"],
+    "etiketler": ["klasik mekanik", "hareket denklemleri"],
     "denklem": "\\begin{aligned} \\nabla\\cdot\\vec{E} &= \\rho/\\varepsilon_0 & \\nabla\\cdot\\vec{B} &= 0 \\\\ \\nabla\\times\\vec{E} &= -\\partial_t\\vec{B} & \\nabla\\times\\vec{B} &= \\mu_0\\vec{J} + \\mu_0\\varepsilon_0\\,\\partial_t\\vec{E} \\end{aligned}",
-    "link": "assets/maxwell-notlari.pdf"
+    "link": "assets/klasik-mekanik-ders-notlari.pdf"
   },
   {
     "id": "sabitler",
